@@ -27,7 +27,9 @@ print(f"10 ÷ 5 = {result}")
 result = power(25,0.5)
 print(f"25 ^ 0.5 = {result}")    
 
-print("=" * 40)
-print("=" * 40)
+# duplicated message
+
+# print("=" * 40)
+# iiiprint("=" * 40)
 print("Demo completed!")
 
